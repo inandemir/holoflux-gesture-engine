@@ -1,0 +1,25 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local binaries & tunnel executables (too large for GitHub)
+cloudflared.exe
+cloudflared
+.tunnel_url.txt
+
+# Environment & secrets
+.env
+*.env
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
